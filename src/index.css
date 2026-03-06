@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  /* Deep, Dark Romantic Palette */
+  --color-romantic-black: #0a0a0a;
+  --color-velvet-rose: #7d1d2e;
+  --color-gold-leaf: #C5A059;
+  --color-cream: #fce4ec;
+
+  /* Fonts */
+  --font-handwriting: "Pinyon Script", cursive;
+  --font-display: "Poppins", sans-serif;
+}
+
+/* Ensure the base background is dark */
+body {
+  @apply bg-romantic-black text-white antialiased overflow-hidden;
+  margin: 0;
+}
+
+/* Custom Glassmorphism effect */
+.perspective-1000 {
+  perspective: 1000px;
+}
